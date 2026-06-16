@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="CarExaminationProject_Api/CarExaminationProject_Api.csproj" Id="3e0866d8-2299-4d84-99ff-f58f52a00a5d" />
+  </Folder>
+  <Folder Name="/Business/">
+    <Project Path="CarExaminationProject_Service/CarExaminationProject_Service.csproj" Id="b1b8a3c5-2224-4232-af15-aeea54ee3f98" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="CarExaminationProject_Domain/CarExaminationProject_Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="CarExaminationProject_Repositories/CarExaminationProject_Repositories.csproj" />
+  </Folder>
+</Solution>
